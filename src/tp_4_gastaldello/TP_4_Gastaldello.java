@@ -3,6 +3,14 @@ package tp_4_gastaldello;
 /**
  *
  * @author Kevin Gastaldello
+ * 
+ * Crear una clase de prueba con método main que:
+    ○ Instancie varios objetos usando ambos constructores.
+    ○ Aplique los métodos actualizarSalario() sobre distintos
+    empleados.
+    ○ Imprima la información de cada empleado con toString().
+    ○ Muestre el total de empleados creados con
+    mostrarTotalEmpleados().
  */
 public class TP_4_Gastaldello {
 
